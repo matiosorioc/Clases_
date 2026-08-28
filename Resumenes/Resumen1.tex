@@ -1,0 +1,856 @@
+
+% !TEX root = ../Clase1_estatica.tex
+\providecommand{\titulo}[1]{%
+    \par\bigskip\noindent\textbf{\large #1}\par\medskip
+}
+
+%===========================================================
+\titulo{1. Concepto de equilibrio}
+
+Una partícula está en equilibrio cuando la resultante de todas las
+fuerzas que actúan sobre ella es igual a cero.
+
+Por la segunda ley de Newton:
+
+\[
+\sum \vec{F}=m\vec{a}
+\]
+
+Si la partícula está en equilibrio:
+
+\[
+\vec{a}=\vec{0}
+\]
+
+por lo tanto:
+
+\[
+\boxed{\sum \vec{F}=\vec{0}}
+\]
+
+En dos dimensiones:
+
+\[
+\boxed{\sum F_x=0}
+\]
+
+\[
+\boxed{\sum F_y=0}
+\]
+
+En tres dimensiones:
+
+\[
+\boxed{\sum F_x=0}
+\]
+
+\[
+\boxed{\sum F_y=0}
+\]
+
+\[
+\boxed{\sum F_z=0}
+\]
+
+%===========================================================
+\titulo{2. Diagrama de cuerpo libre (DCL)}
+
+El \textbf{Diagrama de Cuerpo Libre} consiste en aislar la partícula
+y representar todas las fuerzas que actúan sobre ella.
+
+\begin{enumerate}
+    \item Aislar la partícula.
+    \item Dibujar todas las fuerzas.
+    \item Indicar magnitudes y direcciones.
+    \item Elegir los ejes coordenados.
+    \item Descomponer las fuerzas inclinadas.
+    \item Aplicar las ecuaciones de equilibrio.
+\end{enumerate}
+
+Las fuerzas más comunes son:
+
+\begin{itemize}
+    \item Peso: $W=mg$
+    \item Tensión: $T$
+    \item Fuerzas externas: $F$
+    \item Reacciones o fuerzas de contacto.
+\end{itemize}
+
+%===========================================================
+\titulo{3. Descomposición de fuerzas}
+
+Si una fuerza $F$ forma un ángulo $\theta$ con el eje $x$:
+
+\[
+\boxed{F_x=F\cos\theta}
+\]
+
+\[
+\boxed{F_y=F\sin\theta}
+\]
+
+Por lo tanto:
+
+\[
+\boxed{
+\vec F=F\cos\theta\,\hat i+
+F\sin\theta\,\hat j
+}
+\]
+
+Los signos dependen del sentido de las componentes.
+
+\subsection*{Regla práctica}
+
+Antes de usar seno o coseno, fíjate en el eje respecto al cual está
+medido el ángulo.
+
+\[
+\boxed{\text{adyacente}\rightarrow\cos}
+\]
+
+\[
+\boxed{\text{opuesto}\rightarrow\sin}
+\]
+
+%===========================================================
+\titulo{4. Peso}
+
+El peso de una partícula es:
+
+\[
+\boxed{W=mg}
+\]
+
+donde:
+
+\begin{itemize}
+    \item $m$ es la masa.
+    \item $g$ es la aceleración de gravedad.
+\end{itemize}
+
+El peso siempre apunta verticalmente hacia abajo.
+
+En un sistema $x-y$:
+
+\[
+\boxed{\vec W=-mg\,\hat j}
+\]
+
+%===========================================================
+\titulo{5. Tensión}
+
+Una cuerda o cable ideal ejerce una fuerza de tensión.
+
+La tensión:
+
+\begin{itemize}
+    \item Actúa en la dirección del cable.
+    \item Siempre tira de la partícula.
+    \item Apunta desde la partícula hacia el otro extremo del cable.
+\end{itemize}
+
+Si la tensión tiene magnitud $T$:
+
+\[
+\boxed{\vec T=T\hat u}
+\]
+
+%===========================================================
+\titulo{6. Vector unitario}
+
+El vector unitario indica únicamente la dirección de un vector.
+
+Si:
+
+\[
+\vec r=
+r_x\hat i+r_y\hat j+r_z\hat k
+\]
+
+entonces:
+
+\[
+|\vec r|=
+\sqrt{r_x^2+r_y^2+r_z^2}
+\]
+
+y:
+
+\[
+\boxed{
+\hat u=\frac{\vec r}{|\vec r|}
+}
+\]
+
+Por lo tanto, una fuerza de magnitud $F$ que actúa en la dirección
+de $\vec r$ puede escribirse como:
+
+\[
+\boxed{
+\vec F=F\frac{\vec r}{|\vec r|}
+}
+\]
+
+%===========================================================
+\titulo{7. Fuerza entre dos puntos}
+
+Si una fuerza actúa desde $A$ hacia $B$:
+
+\[
+\boxed{
+\vec r_{AB}=\vec r_B-\vec r_A
+}
+\]
+
+En tres dimensiones:
+
+\[
+\vec r_{AB}
+=
+(x_B-x_A)\hat i+
+(y_B-y_A)\hat j+
+(z_B-z_A)\hat k
+\]
+
+Su magnitud:
+
+\[
+\boxed{
+|\vec r_{AB}|
+=
+\sqrt{
+(x_B-x_A)^2+
+(y_B-y_A)^2+
+(z_B-z_A)^2
+}
+}
+\]
+
+Vector unitario:
+
+\[
+\boxed{
+\hat u_{AB}
+=
+\frac{\vec r_{AB}}
+{|\vec r_{AB}|}
+}
+\]
+
+Fuerza:
+
+\[
+\boxed{
+\vec F=F\hat u_{AB}
+}
+\]
+
+%===========================================================
+\titulo{8. Procedimiento para equilibrio de partículas}
+
+Para resolver un ejercicio:
+
+\begin{enumerate}
+    \item Dibujar el DCL.
+    \item Identificar las fuerzas.
+    \item Elegir los ejes.
+    \item Descomponer las fuerzas.
+    \item Aplicar:
+    \[
+    \sum F_x=0
+    \]
+    \[
+    \sum F_y=0
+    \]
+    \item Resolver las incógnitas.
+    \item Revisar signos y unidades.
+\end{enumerate}
+
+%===========================================================
+\titulo{9. Momento de una fuerza}
+
+Una fuerza puede producir una tendencia a hacer girar un cuerpo.
+
+El momento respecto a un punto $O$ es:
+
+\[
+\boxed{
+\vec M_O=\vec r\times\vec F
+}
+\]
+
+La magnitud es:
+
+\[
+\boxed{
+M_O=rF\sin\theta
+}
+\]
+
+También puede calcularse mediante:
+
+\[
+\boxed{
+M=Fd
+}
+\]
+
+donde $d$ es la distancia perpendicular desde el punto $O$ hasta
+la línea de acción de la fuerza.
+
+%===========================================================
+\titulo{10. Signo del momento}
+
+En problemas bidimensionales se utiliza normalmente:
+
+\[
+\boxed{
+\text{Antihorario}=+
+}
+\]
+
+\[
+\boxed{
+\text{Horario}=-
+}
+\]
+
+Por ejemplo:
+
+\[
+M_1=+F_1d_1
+\]
+
+si es antihorario, y:
+
+\[
+M_2=-F_2d_2
+\]
+
+si es horario.
+
+%===========================================================
+\titulo{11. Par de fuerzas}
+
+Un \textbf{par de fuerzas} está formado por dos fuerzas:
+
+\begin{itemize}
+    \item De igual magnitud.
+    \item Paralelas.
+    \item De sentidos opuestos.
+    \item Aplicadas sobre líneas de acción diferentes.
+\end{itemize}
+
+Por lo tanto:
+
+\[
+\boxed{
+\sum\vec F=\vec 0
+}
+\]
+
+pero generan un momento:
+
+\[
+\boxed{
+\sum\vec M\neq\vec 0
+}
+\]
+
+El efecto de un par de fuerzas es producir una tendencia de
+\textbf{rotación}.
+
+%===========================================================
+\titulo{12. Momento de un par}
+
+La magnitud del momento producido por un par es:
+
+\[
+\boxed{
+M=Fd
+}
+\]
+
+donde:
+
+\begin{itemize}
+    \item $F$ es la magnitud de una de las fuerzas.
+    \item $d$ es la distancia perpendicular entre las líneas de acción.
+\end{itemize}
+
+\textbf{Importante:}
+
+$d$ NO es necesariamente la distancia entre los puntos donde están
+dibujadas las fuerzas.
+
+Debe ser la distancia:
+
+\[
+\boxed{
+\text{perpendicular entre las líneas de acción}
+}
+\]
+
+%===========================================================
+\titulo{13. Propiedad importante del par}
+
+El momento de un par es independiente del punto respecto al cual
+se calcula.
+
+Esto significa que:
+
+\[
+\boxed{
+\vec M_A=\vec M_B
+}
+\]
+
+para cualquier punto $A$ y $B$.
+
+Esto diferencia al par de una fuerza individual.
+
+%===========================================================
+\titulo{14. Suma de momentos}
+
+Si existen varios momentos:
+
+\[
+M_1,M_2,M_3,\ldots
+\]
+
+el momento resultante es:
+
+\[
+\boxed{
+M_R=\sum M_i
+}
+\]
+
+En dos dimensiones:
+
+\[
+\boxed{
+M_R=M_1+M_2+M_3+\cdots
+}
+\]
+
+considerando los signos.
+
+%===========================================================
+\titulo{15. Pares equivalentes}
+
+Dos pares son equivalentes si producen el mismo momento:
+
+\[
+\boxed{
+M_1=M_2
+}
+\]
+
+Como:
+
+\[
+M=Fd
+\]
+
+se tiene:
+
+\[
+\boxed{
+F_1d_1=F_2d_2
+}
+\]
+
+Por ejemplo, para encontrar $F_2$:
+
+\[
+\boxed{
+F_2=\frac{F_1d_1}{d_2}
+}
+\]
+
+%===========================================================
+\titulo{16. Momento en dos dimensiones}
+
+Si una fuerza tiene componentes:
+
+\[
+\vec F=F_x\hat i+F_y\hat j
+\]
+
+y su punto de aplicación tiene coordenadas $(x,y)$ respecto a $O$:
+
+\[
+\boxed{
+M_O=xF_y-yF_x
+}
+\]
+
+Esta fórmula permite calcular directamente el momento.
+
+%===========================================================
+\titulo{17. Momento en tres dimensiones}
+
+En tres dimensiones:
+
+\[
+\boxed{
+\vec M=\vec r\times\vec F
+}
+\]
+
+Se puede calcular mediante:
+
+\[
+\vec M=
+\begin{vmatrix}
+\hat i & \hat j & \hat k\\
+r_x & r_y & r_z\\
+F_x & F_y & F_z
+\end{vmatrix}
+\]
+
+Por lo tanto:
+
+\[
+\boxed{
+\vec M=
+(r_yF_z-r_zF_y)\hat i
+-(r_xF_z-r_zF_x)\hat j
++(r_xF_y-r_yF_x)\hat k
+}
+\]
+
+%===========================================================
+\titulo{18. Teorema de Varignon}
+
+El momento de una fuerza es igual a la suma de los momentos de
+sus componentes:
+
+\[
+\boxed{
+M_O=M_{O,F_x}+M_{O,F_y}
+}
+\]
+
+En dos dimensiones:
+
+\[
+\boxed{
+M_O=xF_y-yF_x
+}
+\]
+
+Es especialmente útil cuando una fuerza inclinada se descompone
+en componentes.
+
+%===========================================================
+\titulo{19. Equilibrio y momentos}
+
+Cuando se estudia un sistema que debe estar completamente en equilibrio,
+se deben cumplir tanto las condiciones de fuerza como las de momento.
+
+En dos dimensiones:
+
+\[
+\boxed{
+\sum F_x=0
+}
+\]
+
+\[
+\boxed{
+\sum F_y=0
+}
+\]
+
+\[
+\boxed{
+\sum M_O=0
+}
+\]
+
+En tres dimensiones:
+
+\[
+\boxed{
+\sum F_x=0
+}
+\]
+
+\[
+\boxed{
+\sum F_y=0
+}
+\]
+
+\[
+\boxed{
+\sum F_z=0
+}
+\]
+
+\[
+\boxed{
+\sum M_x=0
+}
+\]
+
+\[
+\boxed{
+\sum M_y=0
+}
+\]
+
+\[
+\boxed{
+\sum M_z=0
+}
+\]
+
+%===========================================================
+\titulo{20. Diferencia fundamental}
+
+\begin{center}
+\begin{tabular}{|>{\centering\arraybackslash}m{4cm}|
+                >{\centering\arraybackslash}m{4cm}|
+                >{\centering\arraybackslash}m{4cm}|}
+\hline
+\textbf{} & \textbf{Fuerza} & \textbf{Par de fuerzas}\\
+\hline
+Resultante de fuerzas &
+Puede ser $\neq0$ &
+$0$\\
+\hline
+Momento &
+Puede existir &
+$\neq0$\\
+\hline
+Efecto principal &
+Traslación y/o rotación &
+Rotación pura\\
+\hline
+Depende del punto &
+El momento depende del punto &
+El momento del par no depende del punto\\
+\hline
+\end{tabular}
+\end{center}
+
+%===========================================================
+\titulo{21. Cómo saber qué fórmula utilizar}
+
+\subsection*{Caso 1: Fuerza y distancia perpendicular}
+
+Si conocemos la fuerza y la distancia perpendicular:
+
+\[
+\boxed{M=Fd}
+\]
+
+\subsection*{Caso 2: Fuerza y ángulo}
+
+Si conocemos $r$, $F$ y el ángulo:
+
+\[
+\boxed{
+M=rF\sin\theta
+}
+\]
+
+\subsection*{Caso 3: Vectores}
+
+Si tenemos $\vec r$ y $\vec F$:
+
+\[
+\boxed{
+\vec M=\vec r\times\vec F
+}
+\]
+
+\subsection*{Caso 4: Coordenadas en 2D}
+
+Si conocemos $(x,y)$ y $(F_x,F_y)$:
+
+\[
+\boxed{
+M=xF_y-yF_x
+}
+\]
+
+\subsection*{Caso 5: Par de fuerzas}
+
+Si tenemos dos fuerzas iguales, paralelas y opuestas:
+
+\[
+\boxed{
+M=Fd
+}
+\]
+
+%===========================================================
+\titulo{22. Procedimiento general para ejercicios}
+
+\begin{enumerate}
+    \item Leer el problema e identificar qué se pide.
+    
+    \item Dibujar el sistema y realizar el DCL.
+    
+    \item Identificar:
+    \begin{itemize}
+        \item fuerzas,
+        \item tensiones,
+        \item pesos,
+        \item distancias,
+        \item ángulos,
+        \item pares.
+    \end{itemize}
+    
+    \item Elegir un sistema de coordenadas.
+    
+    \item Descomponer las fuerzas:
+    \[
+    F_x=F\cos\theta,
+    \qquad
+    F_y=F\sin\theta
+    \]
+    
+    \item Si corresponde, utilizar:
+    \[
+    \sum F_x=0,
+    \qquad
+    \sum F_y=0
+    \]
+    
+    \item Para momentos utilizar:
+    \[
+    M=Fd
+    \]
+    o:
+    \[
+    \vec M=\vec r\times\vec F
+    \]
+    
+    \item Si el cuerpo está completamente en equilibrio:
+    \[
+    \sum M=0
+    \]
+    
+    \item Resolver las incógnitas.
+    
+    \item Revisar signos y unidades.
+\end{enumerate}
+
+%===========================================================
+\titulo{23. Formulario final}
+
+\subsection*{Equilibrio}
+
+\[
+\boxed{\sum\vec F=\vec0}
+\]
+
+\[
+\boxed{\sum F_x=0}
+\]
+
+\[
+\boxed{\sum F_y=0}
+\]
+
+\[
+\boxed{\sum F_z=0}
+\]
+
+\[
+\boxed{\sum M=0}
+\]
+
+\subsection*{Fuerzas}
+
+\[
+\boxed{W=mg}
+\]
+
+\[
+\boxed{F_x=F\cos\theta}
+\]
+
+\[
+\boxed{F_y=F\sin\theta}
+\]
+
+\subsection*{Vectores}
+
+\[
+\boxed{
+\hat u=\frac{\vec r}{|\vec r|}
+}
+\]
+
+\[
+\boxed{
+\vec F=F\hat u
+}
+\]
+
+\[
+\boxed{
+\vec r_{AB}=\vec r_B-\vec r_A
+}
+\]
+
+\subsection*{Momentos}
+
+\[
+\boxed{
+\vec M=\vec r\times\vec F
+}
+\]
+
+\[
+\boxed{
+M=rF\sin\theta
+}
+\]
+
+\[
+\boxed{
+M=Fd
+}
+\]
+
+\[
+\boxed{
+M=xF_y-yF_x
+}
+\]
+
+\subsection*{Pares}
+
+\[
+\boxed{
+M_{\text{par}}=Fd
+}
+\]
+
+\[
+\boxed{
+F_1d_1=F_2d_2
+}
+\]
+
+\[
+\boxed{
+M_R=\sum M_i
+}
+\]
+
+\[
+\boxed{
+\text{Antihorario}=+
+\qquad
+\text{Horario}=-
+}
+\]
